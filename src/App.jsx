@@ -1,11 +1,19 @@
 import React from "react";
-import UserForm from "./components/UserForm";
-import "./App.css";
+import Navbar from "./Navbar";
+import Sidebar from "./Sidebar";
+import TaskList from "./TaskList";
 
-export default function App() {
-  return (
-    <div style={{ display: "flex", justifyContent: "center", marginTop: "50px" }}>
-      <UserForm />
-    </div>
-  );
+function App() {
+    return(
+        <>
+        <Navbar />
+        <div className="main-container">
+        <Sidebar />
+        <TaskList />
+        </div>
+       
+        </>
+    )
 }
+
+export default App;
